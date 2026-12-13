@@ -1,4 +1,4 @@
-<a href="#"><img align="right" width="260" src="assets/toji.png" alt="Toji" /></a>
+<a href="#"><img align="right" width="342" src="assets/toji.png" alt="Toji" /></a>
 
 > Always building, always breaking — web apps today, satellites tomorrow.<br />
 > *Every project pushes me a little further.*
