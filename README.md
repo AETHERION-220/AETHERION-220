@@ -5,11 +5,11 @@
 
 > Thanks for following along.
 
-<br clear="right" />
+<br />
 
-<div align="center">
-  <img src="assets/quote-banner.svg" width="100%" alt="Now is the time to take risks. Do something bold. You won't regret it. — Elon Musk" />
-</div>
+<img src="assets/quote-minimal.svg" width="460" alt="Now is the time to take risks. Do something bold. You won't regret it. — Elon Musk" />
+
+<br clear="right" />
 
 <br />
 

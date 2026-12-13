@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="520" height="150" viewBox="0 0 520 150" role="img" aria-labelledby="title desc">
+  <title id="title">Elon Musk quote</title>
+  <desc id="desc">Now is the time to take risks. When you don't yet have family obligations, do something bold. You won't regret it.</desc>
+  <defs>
+    <linearGradient id="bar" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#7aa2f7"/>
+      <stop offset="0.55" stop-color="#bb9af7"/>
+      <stop offset="1" stop-color="#ff9e64"/>
+    </linearGradient>
+  </defs>
+
+  <rect x="6" y="14" width="4" height="122" rx="2" fill="url(#bar)"/>
+
+  <text x="30" y="44" fill="#7aa2f7" font-family="Segoe UI, Arial, sans-serif" font-size="17" font-weight="700" letter-spacing="1.5">
+    NOW IS THE TIME TO TAKE RISKS.
+  </text>
+  <text x="30" y="74" fill="#a9b1d6" font-family="Georgia, serif" font-size="15" font-style="italic">
+    When you don&#8217;t yet have family obligations,
+  </text>
+  <text x="30" y="96" fill="#a9b1d6" font-family="Georgia, serif" font-size="15" font-style="italic">
+    do something bold. You won&#8217;t regret it.
+  </text>
+  <text x="30" y="126" fill="#bb9af7" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="600" letter-spacing="2">
+    &#8212; ELON MUSK
+  </text>
+</svg>
